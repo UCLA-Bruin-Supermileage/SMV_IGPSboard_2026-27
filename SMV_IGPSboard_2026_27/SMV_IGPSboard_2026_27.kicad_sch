@@ -2,9 +2,193 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 1a95404f-9c98-496f-83f0-af077088c212)
+	(uuid "1a95404f-9c98-496f-83f0-af077088c212")
 	(paper "A4")
 	(lib_symbols)
+	(sheet
+		(at 115.57 77.47)
+		(size 52.07 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "3d13550a-24f4-48ba-93bc-56c4cc0a6880")
+		(property "Sheetname" "Accelerometer"
+			(at 115.57 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GNSS_Accelerometer.kicad_sch"
+			(at 115.57 100.9146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 29.21)
+		(size 54.61 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c")
+		(property "Sheetname" "Microcontroller"
+			(at 43.18 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GNSS_Microcontroller.kicad_sch"
+			(at 43.18 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 29.21)
+		(size 53.34 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eb6751e1-6596-4653-aba0-1c304e5b9b82")
+		(property "Sheetname" "GNSS_Module"
+			(at 115.57 28.4984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GNSS_Module.kicad_sch"
+			(at 115.57 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 43.18 78.74)
+		(size 54.61 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f1b3fd3b-bdb4-45e9-ba3c-383daab9da5d")
+		(property "Sheetname" "Power"
+			(at 43.18 78.0284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "GNSS_Power.kicad_sch"
+			(at 43.18 103.4546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212"
+					(page "4")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
