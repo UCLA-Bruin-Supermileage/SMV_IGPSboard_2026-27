@@ -2152,7 +2152,7 @@
 			)
 		)
 	)
-	(global_label "STM32_TX"
+	(global_label "GNSS_RX"
 		(shape input)
 		(at 45.72 43.18 180)
 		(fields_autoplaced yes)
@@ -2164,7 +2164,7 @@
 		)
 		(uuid "bba5c90f-e328-4c1c-98cb-4f318c24d1e3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.5426 43.18 0)
+			(at 34.2682 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2176,7 +2176,7 @@
 			)
 		)
 	)
-	(global_label "STM32_RX"
+	(global_label "GNSS_TX"
 		(shape input)
 		(at 45.72 40.64 180)
 		(fields_autoplaced yes)
@@ -2188,7 +2188,7 @@
 		)
 		(uuid "ff199362-4751-4f4c-9045-88156392c65d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 33.2402 40.64 0)
+			(at 34.5706 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
