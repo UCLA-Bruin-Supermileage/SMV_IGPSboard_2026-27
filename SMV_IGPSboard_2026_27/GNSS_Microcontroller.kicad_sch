@@ -4606,6 +4606,18 @@
 		(uuid "d99763f4-7e10-4f2a-ac1d-50e77d602efa")
 	)
 	(junction
+		(at 50.8 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03d67ca3-554e-4187-8834-2509b89cb0d3")
+	)
+	(junction
+		(at 64.77 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "192e03b7-8ec6-4a24-bacc-04e7774bcdcc")
+	)
+	(junction
 		(at 58.42 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4616,6 +4628,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "28d043ad-9e9b-45b9-bedb-e55a69887c83")
+	)
+	(junction
+		(at 50.8 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c4bac1f-16b4-4d35-b053-1fca954fea42")
 	)
 	(junction
 		(at 148.59 115.57)
@@ -4630,10 +4648,16 @@
 		(uuid "3e0d2b8c-0dc9-4590-8d73-5d17c2ccadc8")
 	)
 	(junction
-		(at 78.74 157.48)
+		(at 22.86 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4bfe279f-b8d3-45bb-8894-e8746f3f736c")
+		(uuid "5060abf3-daac-4c8d-b1f5-0839d604d03f")
+	)
+	(junction
+		(at 36.83 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57d99107-7c99-4e14-9535-c56b32e1419d")
 	)
 	(junction
 		(at 151.13 40.64)
@@ -4648,6 +4672,12 @@
 		(uuid "61bf08e3-3fa3-4b7a-b5de-bc39f8936f1e")
 	)
 	(junction
+		(at 36.83 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64653536-5cbe-4493-bd6d-c9aafa2af98f")
+	)
+	(junction
 		(at 22.86 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4658,6 +4688,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7ba40a95-7fc9-490f-8410-068581dbe63f")
+	)
+	(junction
+		(at 36.83 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "817985f9-70e0-4f79-8eb3-fc6cadde44bc")
 	)
 	(junction
 		(at 133.35 35.56)
@@ -4672,36 +4708,6 @@
 		(uuid "abde7770-16ac-4638-9b70-33d67dbfa4ed")
 	)
 	(junction
-		(at 64.77 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc857f43-12e7-4a30-83c1-4bebb45d607f")
-	)
-	(junction
-		(at 36.83 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d00a4e35-c0aa-4dfe-8bdd-552cce77179c")
-	)
-	(junction
-		(at 50.8 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db49604e-5feb-446a-a72c-e79b49371f02")
-	)
-	(junction
-		(at 22.86 172.72)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dca284b6-ee66-4823-ba95-5b4ab2ab4a32")
-	)
-	(junction
-		(at 64.77 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1272829-b354-4620-be98-fbfb064ec286")
-	)
-	(junction
 		(at 139.7 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4714,22 +4720,16 @@
 		(uuid "e4d078c0-aafe-4b5d-9e7c-08d0975886ad")
 	)
 	(junction
+		(at 64.77 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e58a032b-1605-49ac-88f4-8dcea6d20bff")
+	)
+	(junction
 		(at 217.17 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec7b9e6a-665a-44f2-9e46-1f76b4856c2c")
-	)
-	(junction
-		(at 36.83 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "edc1c215-e322-4350-a04c-13649aa174ed")
-	)
-	(junction
-		(at 50.8 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eeaaa5ce-e417-432f-a780-9e69f63e80dd")
 	)
 	(junction
 		(at 163.83 100.33)
@@ -4738,10 +4738,10 @@
 		(uuid "f0e364d8-da25-411c-9994-7fa266c37f99")
 	)
 	(junction
-		(at 36.83 149.86)
+		(at 78.74 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f2fdbd87-2707-4050-a67e-08fc9c220301")
+		(uuid "fa9793a3-2b40-4519-855a-a4da31c70b3f")
 	)
 	(junction
 		(at 139.7 120.65)
@@ -4999,16 +4999,6 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 149.86) (xy 36.83 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13253b0b-579b-4af9-84c3-2633374bda3a")
-	)
-	(wire
-		(pts
 			(xy 139.7 120.65) (xy 139.7 128.27)
 		)
 		(stroke
@@ -5239,13 +5229,23 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 149.86) (xy 50.8 149.86)
+			(xy 22.86 149.86) (xy 36.83 149.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "54e34b5f-c18b-4ed4-8954-b4548d17decc")
+	)
+	(wire
+		(pts
+			(xy 64.77 149.86) (xy 78.74 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "571e1e21-6f5a-4177-a1f7-c2973e2c85fe")
 	)
 	(wire
 		(pts
@@ -5256,6 +5256,16 @@
 			(type default)
 		)
 		(uuid "573ba269-39d5-4a95-a6a3-30c880f07be2")
+	)
+	(wire
+		(pts
+			(xy 64.77 157.48) (xy 78.74 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef52552-4271-4e72-b723-789f5e515166")
 	)
 	(polyline
 		(pts
@@ -5399,16 +5409,6 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 149.86) (xy 78.74 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7a8325a1-fa98-4ed3-b92f-67abd8e25de5")
-	)
-	(wire
-		(pts
 			(xy 151.13 115.57) (xy 151.13 113.03)
 		)
 		(stroke
@@ -5419,13 +5419,23 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 157.48) (xy 78.74 157.48)
+			(xy 50.8 157.48) (xy 64.77 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "82d395b4-5f04-4368-afb2-9be697b49d6b")
+	)
+	(wire
+		(pts
+			(xy 50.8 149.86) (xy 64.77 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84315600-6993-4078-bd19-65fcf2d4674c")
 	)
 	(wire
 		(pts
@@ -5609,7 +5619,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 157.48) (xy 64.77 157.48)
+			(xy 36.83 157.48) (xy 50.8 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5699,7 +5709,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 149.86) (xy 64.77 149.86)
+			(xy 36.83 149.86) (xy 50.8 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5746,16 +5756,6 @@
 			(type default)
 		)
 		(uuid "e0e04c3e-3fca-4385-b166-3444583650c5")
-	)
-	(wire
-		(pts
-			(xy 36.83 157.48) (xy 50.8 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0f38f13-b4b2-41b5-84fa-6abb49b57e2a")
 	)
 	(wire
 		(pts
@@ -6692,88 +6692,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 144.78 74.93 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "10d9a821-7213-4ff9-bdca-744ec4531f29")
-		(property "Reference" "R7"
-			(at 143.51 77.724 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10k"
-			(at 143.51 80.264 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 144.78 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 144.78 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 144.78 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d516be86-ef18-4687-8a62-0176f0a6a976")
-		)
-		(pin "2"
-			(uuid "d41883e2-50ba-4ec5-8e3a-6fbd273e78fb")
-		)
-		(instances
-			(project "SMV_IGPSboard_2026_27"
-				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
 		(at 124.46 115.57 0)
 		(unit 1)
@@ -7291,85 +7209,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 137.16 40.64 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f52c4a7-e84e-4eb3-b31f-f808b5e5c1f0")
-		(property "Reference" "C20"
-			(at 137.16 45.974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 137.16 48.514 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 140.97 39.6748 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 137.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 137.16 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "60a5287b-7aa0-46a3-9d13-5b2147b7a3f0")
-		)
-		(pin "1"
-			(uuid "ac3943be-9587-4bf1-bf5e-775fb645c9c4")
-		)
-		(instances
-			(project "SMV_IGPSboard_2026_27"
-				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 22.86 102.87 0)
 		(unit 1)
@@ -7442,88 +7281,6 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
 					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 50.8 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3ad1f5b9-5112-403e-97e8-6382d2095d04")
-		(property "Reference" "C14"
-			(at 54.61 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 54.61 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 51.7652 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 50.8 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1ee3a09d-b10d-4d8b-96ee-e6a1448608dd")
-		)
-		(pin "1"
-			(uuid "50574873-63a0-43b1-ab4c-0a309d2803f0")
-		)
-		(instances
-			(project "SMV_IGPSboard_2026_27"
-				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -8108,6 +7865,211 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 36.83 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "74e009c1-ab47-4414-8e70-b9e00e18abcf")
+		(property "Reference" "C13"
+			(at 40.64 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 40.64 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 37.7952 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a5dbf1e7-25fc-411c-9422-d3eda68eb96f")
+		)
+		(pin "1"
+			(uuid "48e2a887-fa0b-4b04-b30e-fa89992014ad")
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 36.83 176.53 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "751125c7-b78b-407e-9d68-33c167c4608d")
+		(property "Reference" "C25"
+			(at 42.672 178.308 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 42.672 175.768 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 35.8648 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 36.83 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "TDK"
+			(at 36.83 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4J3X7R1C475M125AE"
+			(at 36.83 176.53 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ebc725c8-6ee7-4a6c-8490-7435c153424d")
+		)
+		(pin "1"
+			(uuid "a456e2e4-add4-46ba-a6d3-b982785dce0b")
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 22.86 153.67 0)
 		(unit 1)
 		(body_style 1)
@@ -8140,7 +8102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 23.8252 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8163,6 +8125,28 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 22.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 22.86 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
 			(at 22.86 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -8260,88 +8244,6 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
 					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 78.74 153.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "81e14872-fbff-4701-bf18-a5ec7e852e68")
-		(property "Reference" "C16"
-			(at 82.55 152.3999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 82.55 154.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 79.7052 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 78.74 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5ea8a53f-a79e-42ca-b043-8b60db1e02fa")
-		)
-		(pin "1"
-			(uuid "3ba8a5ad-4747-47b4-8cc1-f11d6bb6acad")
-		)
-		(instances
-			(project "SMV_IGPSboard_2026_27"
-				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -8691,7 +8593,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 81.28 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8715,6 +8617,28 @@
 		)
 		(property "Description" "Resistor, small US symbol"
 			(at 81.28 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "KOA Speer Electronics, Inc."
+			(at 81.28 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RK73H2ATTD1002F"
+			(at 81.28 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8770,7 +8694,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 25.4 100.0252 0)
 			(hide yes)
 			(show_name no)
@@ -8803,6 +8727,28 @@
 				)
 			)
 		)
+		(property "MN" "TDK"
+			(at 29.21 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CGA4J3X7R1C475M125AE"
+			(at 29.21 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c50a5e91-5efe-4f38-b0f2-a008a8abaf11")
 		)
@@ -8813,6 +8759,110 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
 					(reference "C19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 64.77 153.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9838acf3-d5c4-4b77-ac08-a1a6003d9654")
+		(property "Reference" "C15"
+			(at 68.58 152.3999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 68.58 154.9399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 65.7352 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 64.77 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 64.77 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 64.77 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "df2c9c44-c8aa-4461-9ea9-75e3aac9d87a")
+		)
+		(pin "1"
+			(uuid "6a4b577d-748b-41ad-8e1a-b9232f28c102")
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -9064,7 +9114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "af8af521-c46c-4cad-b0ca-7cbba7627dba")
+		(uuid "ad684433-21b8-4a84-b794-af5c659a1fe2")
 		(property "Reference" "C17"
 			(at 26.67 175.2599 0)
 			(show_name no)
@@ -9087,7 +9137,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 23.8252 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -9120,11 +9170,33 @@
 				)
 			)
 		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 22.86 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 22.86 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
-			(uuid "86810226-c484-47e7-8a01-77660375fd62")
+			(uuid "18352f6e-0924-46f9-b0df-11997ddf329a")
 		)
 		(pin "1"
-			(uuid "b9277641-e97a-4b4f-aa9e-c5d5ead72486")
+			(uuid "3a03f389-4197-46ef-becb-e0da1736be5b")
 		)
 		(instances
 			(project "SMV_IGPSboard_2026_27"
@@ -9455,7 +9527,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 64.77 153.67 0)
+		(at 50.8 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9464,9 +9536,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c0b2c4b7-7781-44d7-823e-3049c13bf57a")
-		(property "Reference" "C15"
-			(at 68.58 152.3999 0)
+		(uuid "c4eebc06-2956-4f2b-bd26-13afd30f571f")
+		(property "Reference" "C14"
+			(at 54.61 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9477,7 +9549,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 68.58 154.9399 0)
+			(at 54.61 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9487,8 +9559,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 65.7352 157.48 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 51.7652 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9499,7 +9571,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 153.67 0)
+			(at 50.8 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9510,7 +9582,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 64.77 153.67 0)
+			(at 50.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 50.8 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 50.8 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9521,15 +9615,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "ac1e2d52-2a4e-4a70-ab22-4c2ee5862fd3")
+			(uuid "be2cb160-0e8a-4fd2-ad58-cdd0bb4aee38")
 		)
 		(pin "1"
-			(uuid "6ad9c96c-0c1f-4da5-98ff-bf602572bcc1")
+			(uuid "22369d5e-8a1d-4d4d-8a88-fe4056755b27")
 		)
 		(instances
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C15")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9692,8 +9786,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 36.83 176.53 0)
+		(lib_id "Device:R_Small_US")
+		(at 144.78 74.93 270)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9701,10 +9796,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd3bf4f1-29a0-4324-bbb2-f86a2d0e81af")
-		(property "Reference" "C18"
-			(at 40.64 175.2599 0)
+		(uuid "c9f9dc1e-d659-4d7c-9fbb-b2bae05b0613")
+		(property "Reference" "R7"
+			(at 143.51 77.978 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9714,8 +9808,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7uF"
-			(at 40.64 177.7999 0)
+		(property "Value" "10k"
+			(at 143.51 80.518 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9725,8 +9819,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 37.7952 180.34 0)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 144.78 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9737,7 +9831,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 176.53 0)
+			(at 144.78 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9747,8 +9841,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 36.83 176.53 0)
+		(property "Description" "Resistor, small US symbol"
+			(at 144.78 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9758,16 +9852,38 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "f6614e20-472b-4063-8887-0f28c23de8b5")
+		(property "MN" "KOA Speer Electronics, Inc."
+			(at 144.78 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RK73H2ATTD1002F"
+			(at 144.78 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "f4094c80-25da-40bf-b54c-3b4190e4e275")
+			(uuid "ad375955-e68c-49fc-9e9f-37fc56c5175a")
+		)
+		(pin "2"
+			(uuid "41241936-d4c9-49da-bb68-48e87744965b")
 		)
 		(instances
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C18")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -9926,6 +10042,107 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 137.16 40.64 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "da1bde2d-fcd6-43b7-bfa8-2fe508ed4968")
+		(property "Reference" "C18"
+			(at 137.16 44.196 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF"
+			(at 137.16 46.736 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 133.35 41.6052 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 137.16 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e37c0364-70c3-46c8-a7e7-3d24f199ab54")
+		)
+		(pin "1"
+			(uuid "c70fa461-895e-412a-81b3-c196fd61d249")
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -10189,7 +10406,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 36.83 153.67 0)
+		(at 78.74 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10198,9 +10415,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "fdeee6a6-e5c2-4e95-8de7-80a8e8b56ece")
-		(property "Reference" "C13"
-			(at 40.64 152.3999 0)
+		(uuid "f1fb1960-584e-4e2c-8632-531395d41cfb")
+		(property "Reference" "C16"
+			(at 82.55 152.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10211,7 +10428,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 40.64 154.9399 0)
+			(at 82.55 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10221,8 +10438,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 37.7952 157.48 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 79.7052 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10233,7 +10450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 153.67 0)
+			(at 78.74 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10244,7 +10461,29 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 36.83 153.67 0)
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MN" "Samsung Electro-Mechanics"
+			(at 78.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21B104KBCNNNC"
+			(at 78.74 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10255,15 +10494,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "c677674d-5ed6-48e9-8bb3-747ec4686643")
+			(uuid "211b98a5-55b1-4e9a-983f-28849bb3b1ad")
 		)
 		(pin "1"
-			(uuid "bf6db71b-f36a-4ab6-8208-6c75c8eb975d")
+			(uuid "c3bdd802-8292-4bc1-a8fc-c1750de24d37")
 		)
 		(instances
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/bceb4ae6-7537-4ce2-a4d8-55ecb8c37d8c"
-					(reference "C13")
+					(reference "C16")
 					(unit 1)
 				)
 			)
