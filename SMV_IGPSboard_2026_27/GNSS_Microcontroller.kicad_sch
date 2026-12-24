@@ -4371,7 +4371,7 @@
 	)
 	(text "EXTERNAL CRYSTAL OSCILLATOR FOR USB DATA COMMUNICATION"
 		(exclude_from_sim no)
-		(at 225.298 110.998 0)
+		(at 228.6 107.188 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4496,7 +4496,7 @@
 		(uuid "360dfca7-9f80-47a1-ba48-afe82066728e")
 	)
 	(junction
-		(at 217.17 95.25)
+		(at 228.6 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e0d2b8c-0dc9-4590-8d73-5d17c2ccadc8")
@@ -4586,7 +4586,7 @@
 		(uuid "e58a032b-1605-49ac-88f4-8dcea6d20bff")
 	)
 	(junction
-		(at 217.17 69.85)
+		(at 228.6 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec7b9e6a-665a-44f2-9e46-1f76b4856c2c")
@@ -4789,7 +4789,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 95.25) (xy 217.17 95.25)
+			(xy 219.71 96.52) (xy 228.6 96.52)
 		)
 		(stroke
 			(width 0)
@@ -4969,7 +4969,7 @@
 	)
 	(polyline
 		(pts
-			(xy 194.31 105.41) (xy 194.31 59.69)
+			(xy 196.85 105.41) (xy 196.85 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4979,7 +4979,7 @@
 	)
 	(polyline
 		(pts
-			(xy 194.31 59.69) (xy 251.46 59.69)
+			(xy 196.85 60.96) (xy 261.62 60.96)
 		)
 		(stroke
 			(width 0)
@@ -4989,7 +4989,7 @@
 	)
 	(polyline
 		(pts
-			(xy 251.46 59.69) (xy 251.46 107.95)
+			(xy 261.62 60.96) (xy 261.62 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5147,16 +5147,6 @@
 		)
 		(uuid "573ba269-39d5-4a95-a6a3-30c880f07be2")
 	)
-	(polyline
-		(pts
-			(xy 194.31 97.79) (xy 195.58 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ecc3a45-f30b-4afd-871d-b6bb7e288ed8")
-	)
 	(wire
 		(pts
 			(xy 64.77 157.48) (xy 78.74 157.48)
@@ -5239,7 +5229,7 @@
 	)
 	(polyline
 		(pts
-			(xy 251.46 107.95) (xy 194.31 107.95)
+			(xy 261.62 109.22) (xy 196.85 109.22)
 		)
 		(stroke
 			(width 0)
@@ -5309,7 +5299,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 69.85) (xy 229.87 69.85)
+			(xy 236.22 71.12) (xy 241.3 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5419,7 +5409,7 @@
 	)
 	(polyline
 		(pts
-			(xy 194.31 107.95) (xy 194.31 97.79)
+			(xy 196.85 109.22) (xy 196.85 97.79)
 		)
 		(stroke
 			(width 0)
@@ -5499,7 +5489,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 69.85) (xy 217.17 69.85)
+			(xy 219.71 71.12) (xy 228.6 71.12)
 		)
 		(stroke
 			(width 0)
@@ -5569,7 +5559,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 86.36) (xy 217.17 95.25)
+			(xy 228.6 87.63) (xy 228.6 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5719,7 +5709,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 95.25) (xy 229.87 95.25)
+			(xy 236.22 96.52) (xy 241.3 96.52)
 		)
 		(stroke
 			(width 0)
@@ -5769,7 +5759,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 69.85) (xy 217.17 78.74)
+			(xy 228.6 71.12) (xy 228.6 80.01)
 		)
 		(stroke
 			(width 0)
@@ -5908,7 +5898,7 @@
 		(uuid "5d656fc8-b506-469a-aa22-f2f36b7df45a")
 	)
 	(label "OSC_OUT"
-		(at 208.28 95.25 180)
+		(at 219.71 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5928,7 +5918,7 @@
 		(uuid "83ea98e1-aeab-4028-9e09-4c9d9843d924")
 	)
 	(label "OSC_IN"
-		(at 208.28 69.85 180)
+		(at 219.71 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6455,7 +6445,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 229.87 95.25 0)
+		(at 241.3 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6466,7 +6456,7 @@
 		(fields_autoplaced yes)
 		(uuid "09642e1c-847f-4ed7-80cf-ef4ece8c215d")
 		(property "Reference" "#PWR016"
-			(at 229.87 101.6 0)
+			(at 241.3 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,7 +6467,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 100.33 0)
+			(at 241.3 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6487,7 +6477,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 95.25 0)
+			(at 241.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6498,7 +6488,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 95.25 0)
+			(at 241.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6509,7 +6499,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 95.25 0)
+			(at 241.3 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6971,7 +6961,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 229.87 69.85 0)
+		(at 241.3 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6982,7 +6972,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e615d78-1273-49fa-a629-883d1fec5155")
 		(property "Reference" "#PWR017"
-			(at 229.87 76.2 0)
+			(at 241.3 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6993,7 +6983,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 74.93 0)
+			(at 241.3 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7003,7 +6993,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 229.87 69.85 0)
+			(at 241.3 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7014,7 +7004,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 69.85 0)
+			(at 241.3 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7025,7 +7015,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 229.87 69.85 0)
+			(at 241.3 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8890,7 +8880,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 220.98 69.85 270)
+		(at 232.41 71.12 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8898,10 +8888,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a0866fc3-7efe-4e15-ac39-54ac4f0cb5a5")
 		(property "Reference" "C23"
-			(at 220.98 62.23 90)
+			(at 232.41 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8911,7 +8900,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 220.98 64.77 90)
+			(at 232.41 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8921,7 +8910,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 70.8152 0)
+			(at 228.6 72.0852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8932,7 +8921,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 69.85 0)
+			(at 232.41 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8943,7 +8932,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 220.98 69.85 0)
+			(at 232.41 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8954,7 +8943,7 @@
 			)
 		)
 		(property "MN" "YAGEO"
-			(at 220.98 69.85 90)
+			(at 232.41 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8965,7 +8954,7 @@
 			)
 		)
 		(property "MPN" "CC0805JRNPO9BN120"
-			(at 220.98 69.85 90)
+			(at 232.41 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9536,7 +9525,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 220.98 95.25 270)
+		(at 232.41 96.52 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9546,7 +9535,7 @@
 		(dnp no)
 		(uuid "c50d2f3f-974a-4604-acea-d3f2ab7b4f4e")
 		(property "Reference" "C24"
-			(at 220.472 101.6 90)
+			(at 232.41 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9556,7 +9545,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 220.472 104.14 90)
+			(at 232.41 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9566,7 +9555,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 96.2152 0)
+			(at 228.6 97.4852 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9577,7 +9566,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 220.98 95.25 0)
+			(at 232.41 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9588,7 +9577,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 220.98 95.25 0)
+			(at 232.41 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10333,7 +10322,7 @@
 	)
 	(symbol
 		(lib_id "Device:Crystal")
-		(at 217.17 82.55 270)
+		(at 228.6 83.82 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10344,7 +10333,7 @@
 		(fields_autoplaced yes)
 		(uuid "e651504f-7470-49c0-a6cc-7db5990ed20a")
 		(property "Reference" "Y1"
-			(at 220.98 81.2799 90)
+			(at 232.41 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10355,7 +10344,7 @@
 			)
 		)
 		(property "Value" "8MHZ Crystal"
-			(at 220.98 83.8199 90)
+			(at 232.41 85.0899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10366,7 +10355,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Crystal_SMD_Qantek_QC5CB-2Pin_5x3.2mm"
-			(at 217.17 82.55 0)
+			(at 228.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10377,7 +10366,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 82.55 0)
+			(at 228.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10388,7 +10377,7 @@
 			)
 		)
 		(property "Description" "Two pin crystal"
-			(at 217.17 82.55 0)
+			(at 228.6 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10399,7 +10388,7 @@
 			)
 		)
 		(property "MN" "Aker Technology Corp"
-			(at 217.17 82.55 90)
+			(at 228.6 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10410,7 +10399,7 @@
 			)
 		)
 		(property "MPN" "C5S-8.000-12-2020-X-R"
-			(at 217.17 82.55 90)
+			(at 228.6 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
