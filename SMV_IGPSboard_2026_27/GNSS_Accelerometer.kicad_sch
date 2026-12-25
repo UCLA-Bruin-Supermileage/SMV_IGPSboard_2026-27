@@ -1282,7 +1282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 85.09 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -1598,7 +1598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 97.79 36.83 0)
 			(hide yes)
 			(show_name no)

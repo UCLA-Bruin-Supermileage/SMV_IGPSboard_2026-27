@@ -4556,12 +4556,6 @@
 		(uuid "8f065545-70a5-4c3e-b2d4-3686340864e9")
 	)
 	(junction
-		(at 180.34 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2731a60-e7f9-47ba-8610-2252320b6ddd")
-	)
-	(junction
 		(at 62.23 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5496,16 +5490,6 @@
 			(type default)
 		)
 		(uuid "b2781f92-8195-49cc-bb02-616e5b2cb4b3")
-	)
-	(wire
-		(pts
-			(xy 180.34 100.33) (xy 180.34 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2b5a94c-1c63-49f2-849c-cce77cc27a0f")
 	)
 	(wire
 		(pts
@@ -6633,7 +6617,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 128.27 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -9785,7 +9769,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 180.34 106.68 0)
+		(at 180.34 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9796,7 +9780,7 @@
 		(fields_autoplaced yes)
 		(uuid "d7d1d33c-a2dd-4363-8575-f3d2e3ffcfc8")
 		(property "Reference" "#PWR045"
-			(at 180.34 113.03 0)
+			(at 180.34 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9807,7 +9791,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 182.88 107.9499 0)
+			(at 182.88 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9818,7 +9802,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 180.34 106.68 0)
+			(at 180.34 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9829,7 +9813,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 180.34 106.68 0)
+			(at 180.34 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9840,7 +9824,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 180.34 106.68 0)
+			(at 180.34 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
