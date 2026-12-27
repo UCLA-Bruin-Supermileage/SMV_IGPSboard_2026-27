@@ -9,6 +9,8 @@
 	(paper "A4")
 	(layers
 		(0 "F.Cu" signal)
+		(4 "In1.Cu" signal)
+		(6 "In2.Cu" signal)
 		(2 "B.Cu" signal)
 		(9 "F.Adhes" user "F.Adhesive")
 		(11 "B.Adhes" user "B.Adhesive")
@@ -34,6 +36,67 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "prepreg")
+				(thickness 0.1)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In1.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 2"
+				(type "core")
+				(thickness 1.24)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "In2.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 3"
+				(type "prepreg")
+				(thickness 0.1)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +113,9 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
+		(aux_axis_origin 80.5 123)
+		(grid_origin 80.5 123)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -90,7 +156,7 @@
 	(footprint "SMV_ICs:MAX-F10S_UBL"
 		(layer "F.Cu")
 		(uuid "127e0ba1-7da0-4ab2-9083-ede9803c3785")
-		(at 118.6896 107.1269)
+		(at 150.6601 47.0267)
 		(tags "MAX-F10S-00B ")
 		(property "Reference" "U4"
 			(at 0 0 0)
@@ -995,7 +1061,7 @@
 	(footprint "Package_TO_SOT_SMD:SOT-23-5"
 		(layer "F.Cu")
 		(uuid "7fad5a50-0105-49f5-aee0-1ba14b98e54a")
-		(at 129.445 103.35)
+		(at 161.4155 43.2498)
 		(descr "SOT, 5 Pin (JEDEC MO-178 Var AA https://www.jedec.org/document_search?search_api_views_fulltext=MO-178)")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "U3"
@@ -1397,7 +1463,7 @@
 	(footprint "Package_QFP:LQFP-64_10x10mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "8f7e2338-b6b6-44ef-93b4-a709ac126b58")
-		(at 119.725 91.725)
+		(at 151.6955 31.6248)
 		(descr "LQFP, 64 Pin (https://www.analog.com/media/en/technical-documentation/data-sheets/ad7606_7606-6_7606-4.pdf)")
 		(tags "LQFP QFP")
 		(property "Reference" "U1"
@@ -2444,7 +2510,7 @@
 	(footprint "SMV_ICs:BMI088"
 		(layer "F.Cu")
 		(uuid "a95e6b55-fd85-4c69-b023-534a3f097ddf")
-		(at 137.045 103.75)
+		(at 169.0155 43.6498)
 		(property "Reference" "U2"
 			(at 0.178 -3.121 0)
 			(layer "F.SilkS")
@@ -2914,7 +2980,7 @@
 	(footprint "Package_SON:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm_ThermalVias"
 		(layer "F.Cu")
 		(uuid "c928691c-b564-46f6-929a-7c2b5beb4a9f")
-		(at 128.895 107.46)
+		(at 160.8655 47.3598)
 		(descr "Texas DSG0008A WSON, 8 Pin (https://www.ti.com/lit/ds/symlink/mspm0c1104.pdf)")
 		(tags "Texas WSON NoLead")
 		(property "Reference" "U6"
@@ -3316,7 +3382,7 @@
 	(footprint "SMV_ICs:PDIP8_300MC_MCH"
 		(layer "F.Cu")
 		(uuid "f7261dbf-6374-40a5-9af8-a1f9ce2d8537")
-		(at 128.5295 86.6002)
+		(at 160.5 26.5)
 		(tags "MCP2562-E/P ")
 		(property "Reference" "U5"
 			(at 3.81 3.81 0)
@@ -4125,6 +4191,115 @@
 			(uuid "1a72c9a3-faf8-4771-9724-e88ed584e826")
 		)
 		(embedded_fonts no)
+	)
+	(gr_line
+		(start 80.5 63)
+		(end 80.5 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(locked yes)
+		(layer "Edge.Cuts")
+		(uuid "237014b0-c75f-4aa6-8e02-183506d781df")
+	)
+	(gr_line
+		(start 80.5 63)
+		(end 160.5 63)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(locked yes)
+		(layer "Edge.Cuts")
+		(uuid "1f1c8f4f-f177-466e-939a-02768f7d9bea")
+	)
+	(gr_line
+		(start 80.5 123)
+		(end 160.5 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(locked yes)
+		(layer "Edge.Cuts")
+		(uuid "a22b4067-8cd8-4c36-9e8c-e7f8aaa9293f")
+	)
+	(gr_line
+		(start 160.5 63)
+		(end 160.5 123)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(locked yes)
+		(layer "Edge.Cuts")
+		(uuid "bdf302f8-1384-4642-b8bb-d6b8e6a83698")
+	)
+	(zone
+		(net "GND")
+		(layers "B.Cu" "In1.Cu")
+		(uuid "f2fa44e6-f8e3-41b9-ab41-bdc899063b56")
+		(name "GND")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0.5)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 80.5 63) (xy 160.5 63) (xy 160.5 123) (xy 80.5 123)
+			)
+		)
+	)
+	(zone
+		(net "+5V")
+		(layer "In1.Cu")
+		(uuid "c02804b2-77f1-4044-9ed1-a959f4e3f557")
+		(name "5V")
+		(hatch edge 0.5)
+		(priority 2)
+		(connect_pads
+			(clearance 0.5)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 122 63) (xy 160.5 63) (xy 160.5 123) (xy 122 123)
+			)
+		)
+	)
+	(zone
+		(net "+3V3")
+		(layer "In2.Cu")
+		(uuid "43826f5e-f9c8-44c9-bd90-8f6f3bd3844a")
+		(name "3.3")
+		(hatch edge 0.5)
+		(priority 1)
+		(connect_pads
+			(clearance 0.5)
+		)
+		(min_thickness 0.25)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy 80.5 63) (xy 122 63) (xy 122 123) (xy 80.5 123)
+			)
+		)
 	)
 	(embedded_fonts no)
 )
