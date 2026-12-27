@@ -943,14 +943,17 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:AMS1117-3.3"
+		(symbol "Regulator_Linear:TLV75733PDBV"
+			(pin_names
+				(offset 0.254)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at -3.81 3.175 0)
+				(at -3.81 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -959,8 +962,8 @@
 					)
 				)
 			)
-			(property "Value" "AMS1117-3.3"
-				(at 0 3.175 0)
+			(property "Value" "TLV75733PDBV"
+				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -970,8 +973,20 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 0 5.08 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
+				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -981,18 +996,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-				(at 2.54 -6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
+			(property "Description" "1A Low IQ Small Size Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1003,7 +1007,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "linear regulator ldo fixed positive"
+			(property "ki_keywords" "LDO Regulator Fixed Positive"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1014,7 +1018,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOT?223*TabPin2*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1025,10 +1029,10 @@
 					)
 				)
 			)
-			(symbol "AMS1117-3.3_0_1"
+			(symbol "TLV75733PDBV_0_1"
 				(rectangle
-					(start -5.08 -5.08)
-					(end 5.08 1.905)
+					(start -5.08 4.445)
+					(end 5.08 -5.08)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1038,11 +1042,11 @@
 					)
 				)
 			)
-			(symbol "AMS1117-3.3_1_1"
+			(symbol "TLV75733PDBV_1_1"
 				(pin power_in line
-					(at 0 -7.62 90)
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "GND"
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1057,10 +1061,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 7.62 0 180)
+				(pin power_in line
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "VO"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1075,10 +1079,10 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
-					(name "VI"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1086,6 +1090,43 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2222,7 +2263,7 @@
 	)
 	(text "LDO 5V to 3V3, 1A"
 		(exclude_from_sim no)
-		(at 27.432 88.138 0)
+		(at 27.432 89.916 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2299,6 +2340,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c3179ef-812f-48e2-8bc8-46035a9bb618")
+	)
+	(junction
+		(at 27.94 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33d5fd4d-d141-4128-b38d-f69cde4f5e8c")
 	)
 	(junction
 		(at 49.53 72.39)
@@ -2484,7 +2531,7 @@
 	)
 	(polyline
 		(pts
-			(xy 60.96 90.17) (xy 60.96 63.5)
+			(xy 59.69 91.44) (xy 59.69 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2511,6 +2558,16 @@
 			(type default)
 		)
 		(uuid "745b07b4-1a23-4832-ab9c-2c7157781d27")
+	)
+	(wire
+		(pts
+			(xy 27.94 72.39) (xy 29.21 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76ba46c1-08e4-4791-981e-5892ad68a0f3")
 	)
 	(polyline
 		(pts
@@ -2544,6 +2601,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 74.93) (xy 27.94 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "913e48ec-641b-4d3a-9f2c-297faec9ff3c")
+	)
+	(wire
+		(pts
 			(xy 80.01 34.29) (xy 83.82 34.29)
 		)
 		(stroke
@@ -2561,6 +2628,16 @@
 			(type default)
 		)
 		(uuid "96a1c14b-55f3-4bca-ab84-6f868b3df79c")
+	)
+	(wire
+		(pts
+			(xy 27.94 72.39) (xy 21.59 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d0600a4-a841-4be7-810f-a34c058e3ab9")
 	)
 	(polyline
 		(pts
@@ -2584,7 +2661,7 @@
 	)
 	(polyline
 		(pts
-			(xy 16.51 90.17) (xy 60.96 90.17)
+			(xy 16.51 91.44) (xy 59.69 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2594,7 +2671,7 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 72.39) (xy 29.21 72.39)
+			(xy 27.94 74.93) (xy 29.21 74.93)
 		)
 		(stroke
 			(width 0)
@@ -2624,7 +2701,7 @@
 	)
 	(polyline
 		(pts
-			(xy 16.51 63.5) (xy 16.51 90.17)
+			(xy 16.51 63.5) (xy 16.51 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2704,7 +2781,7 @@
 	)
 	(polyline
 		(pts
-			(xy 16.51 63.5) (xy 60.96 63.5)
+			(xy 16.51 63.5) (xy 59.69 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2818,7 +2895,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 29.21 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -2898,7 +2975,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 166.37 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -2948,7 +3025,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 36.83 80.01 0)
+		(at 36.83 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2958,7 +3035,7 @@
 		(dnp no)
 		(uuid "0da97194-f6a1-49dc-ac37-4cb75b3abf91")
 		(property "Reference" "#PWR032"
-			(at 36.83 86.36 0)
+			(at 36.83 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2969,7 +3046,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 36.83 83.82 0)
+			(at 36.83 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2979,7 +3056,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 80.01 0)
+			(at 36.83 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2990,7 +3067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 80.01 0)
+			(at 36.83 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3001,7 +3078,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 36.83 80.01 0)
+			(at 36.83 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3056,7 +3133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 72.39 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -3365,7 +3442,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 134.62 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -3447,7 +3524,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 143.51 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -3518,7 +3595,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
+		(property "Value" "1uF"
 			(at 24.13 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3529,7 +3606,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 21.59 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -3844,7 +3921,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 72.39 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4002,7 +4079,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 66.04 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -4314,7 +4391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 83.82 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -4385,7 +4462,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "1uF"
 			(at 52.07 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,7 +4473,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 49.53 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -4478,7 +4555,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 168.91 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4571,7 +4648,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 125.73 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -4789,89 +4866,6 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/f1b3fd3b-bdb4-45e9-ba3c-383daab9da5d"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:AMS1117-3.3")
-		(at 36.83 72.39 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d158f93-dc62-45a1-b47f-4d76740ae402")
-		(property "Reference" "U7"
-			(at 36.83 66.04 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AMS1117-3.3"
-			(at 36.83 68.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 36.83 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
-			(at 39.37 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1A Low Dropout regulator, positive, 3.3V fixed output, SOT-223"
-			(at 36.83 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "cc6d79fa-5a8b-4843-9cae-212f96757514")
-		)
-		(pin "2"
-			(uuid "63653142-b0d2-4862-89cc-4012ce9e9a8e")
-		)
-		(pin "1"
-			(uuid "0363ec25-167a-4056-84a9-d8d146d1ebef")
-		)
-		(instances
-			(project "SMV_IGPSboard_2026_27"
-				(path "/1a95404f-9c98-496f-83f0-af077088c212/f1b3fd3b-bdb4-45e9-ba3c-383daab9da5d"
-					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -5313,7 +5307,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5356,6 +5350,96 @@
 			(project "SMV_IGPSboard_2026_27"
 				(path "/1a95404f-9c98-496f-83f0-af077088c212/f1b3fd3b-bdb4-45e9-ba3c-383daab9da5d"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Regulator_Linear:TLV75733PDBV")
+		(at 36.83 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d462e324-be48-4b33-ae90-0fb73881eb45")
+		(property "Reference" "U6"
+			(at 36.83 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV75733PDBV"
+			(at 36.83 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 36.83 66.675 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv757p.pdf"
+			(at 36.83 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1A Low IQ Small Size Low Dropout Voltage Regulator, Fixed Output 3.3V, SOT-23-5"
+			(at 36.83 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f724a42-43f9-456a-ae8c-0dd2195d2087")
+		)
+		(pin "5"
+			(uuid "1ed87547-3f11-4b85-82e2-5e2765f14899")
+		)
+		(pin "2"
+			(uuid "eb5d3f94-2d44-4c55-ab35-9b95c8ec8852")
+		)
+		(pin "4"
+			(uuid "d3822373-62b1-451d-afcf-3402497ed4e4")
+		)
+		(pin "3"
+			(uuid "e747e85f-9302-4aab-a7ea-05ccbd3b3f5c")
+		)
+		(instances
+			(project "SMV_IGPSboard_2026_27"
+				(path "/1a95404f-9c98-496f-83f0-af077088c212/f1b3fd3b-bdb4-45e9-ba3c-383daab9da5d"
+					(reference "U6")
 					(unit 1)
 				)
 			)
