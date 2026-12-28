@@ -1282,6 +1282,16 @@
 		)
 		(uuid "fb1edcdb-47f2-462a-a8cf-e6c1732841a8")
 	)
+	(wire
+		(pts
+			(xy 125.73 30.48) (xy 125.73 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fff092f5-78ca-4c97-817c-915cece075ec")
+	)
 	(global_label "A0_GYRO"
 		(shape input)
 		(at 95.25 40.64 0)
@@ -2457,7 +2467,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 125.73 33.02 0)
+		(at 125.73 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2468,7 +2478,7 @@
 		(fields_autoplaced yes)
 		(uuid "e31be50e-0561-4e9a-be70-6105aa33adb3")
 		(property "Reference" "#PWR010"
-			(at 125.73 36.83 0)
+			(at 125.73 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2479,7 +2489,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 125.73 27.94 0)
+			(at 125.73 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2489,7 +2499,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 33.02 0)
+			(at 125.73 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2500,7 +2510,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 33.02 0)
+			(at 125.73 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2511,7 +2521,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 125.73 33.02 0)
+			(at 125.73 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
