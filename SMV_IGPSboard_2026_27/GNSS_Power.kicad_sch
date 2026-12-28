@@ -2899,7 +2899,7 @@
 		)
 		(uuid "19a70d97-a5d7-487a-8e7d-e1ee22fc2b09")
 	)
-	(text "BUCK 12V to 5V, 0.5A"
+	(text "BUCK 12V to 5V, 1A"
 		(exclude_from_sim no)
 		(at 27.94 55.626 0)
 		(effects
