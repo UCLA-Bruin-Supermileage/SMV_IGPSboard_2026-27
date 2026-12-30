@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.0,
-          "height": 3.0,
-          "width": 1.5
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 1.27
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 1,
+          "border_display_style": 2,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 2,
+          "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -716,7 +716,7 @@
         "uuid": "1a95404f-9c98-496f-83f0-af077088c212"
       }
     ],
-    "used_designators": "#PWR1-45,#PWR53-56,AE1,C1-21,C23-28,D1-3,F1,J1-2,J4,L1-2,P1,R1-8,R12,SW1-2,TP1-2,U1-8,Y1",
+    "used_designators": "#PWR1-45,#PWR53-54,#PWR57,AE1,C1-21,C23-27,D1,D4-7,J1-2,J4,L1-2,P1,R1-8,R12-15,SW1-2,TP1-5,U1-8,Y1",
     "variants": []
   },
   "sheets": [
